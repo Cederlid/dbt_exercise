@@ -1,0 +1,42 @@
+[0m14:29:53.653782 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1052b1070>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x107e749b0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x107e74680>]}
+
+
+============================== 14:29:53.656952 | 1b0141a6-b68b-492b-b642-0aee0d2fcfd0 ==============================
+[0m14:29:53.656952 [info ] [MainThread]: Running with dbt=1.10.11
+[0m14:29:53.657273 [debug] [MainThread]: running dbt with arguments {'quiet': 'False', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'indirect_selection': 'eager', 'cache_selected_only': 'False', 'log_format': 'default', 'empty': 'False', 'log_path': '/Users/wijdancederlid/Desktop/data-enginering/dbt-exercise/my_dbt_project/dbt/logs', 'target_path': 'None', 'printer_width': '80', 'log_cache_events': 'False', 'introspect': 'True', 'static_parser': 'True', 'fail_fast': 'False', 'debug': 'False', 'use_colors': 'True', 'partial_parse': 'True', 'no_print': 'None', 'profiles_dir': '/Users/wijdancederlid/.dbt', 'send_anonymous_usage_stats': 'True', 'version_check': 'True', 'write_json': 'True', 'warn_error': 'None', 'invocation_command': 'dbt run -s stg_customers_unnested.sql', 'use_experimental_parser': 'False'}
+[0m14:29:53.659012 [error] [MainThread]: Encountered an error:
+Runtime Error
+  Could not find profile named 'my_data'
+[0m14:29:53.660910 [debug] [MainThread]: Resource report: {"command_name": "run", "command_success": false, "command_wall_clock_time": 0.051687833, "process_in_blocks": "0", "process_kernel_time": 0.136263, "process_mem_max_rss": "106250240", "process_out_blocks": "0", "process_user_time": 0.727077}
+[0m14:29:53.661211 [debug] [MainThread]: Command `dbt run` failed at 14:29:53.661160 after 0.05 seconds
+[0m14:29:53.661401 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x107caf770>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x107e74860>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x107e76390>]}
+[0m14:29:53.661582 [debug] [MainThread]: Flushing usage events
+[0m14:29:54.312411 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m14:31:16.047713 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x108a78ad0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1092f4830>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1092f4500>]}
+
+
+============================== 14:31:16.050814 | 4c3e11f2-4d3c-4723-9833-9b0105cac498 ==============================
+[0m14:31:16.050814 [info ] [MainThread]: Running with dbt=1.10.11
+[0m14:31:16.051132 [debug] [MainThread]: running dbt with arguments {'cache_selected_only': 'False', 'indirect_selection': 'eager', 'send_anonymous_usage_stats': 'True', 'printer_width': '80', 'partial_parse': 'True', 'log_cache_events': 'False', 'use_experimental_parser': 'False', 'empty': 'False', 'write_json': 'True', 'fail_fast': 'False', 'no_print': 'None', 'target_path': 'None', 'warn_error': 'None', 'quiet': 'False', 'debug': 'False', 'log_format': 'default', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'version_check': 'True', 'invocation_command': 'dbt run -s stg_customers_unnested.sql', 'introspect': 'True', 'static_parser': 'True', 'profiles_dir': '/Users/wijdancederlid/.dbt', 'use_colors': 'True', 'log_path': '/Users/wijdancederlid/Desktop/data-enginering/dbt-exercise/my_dbt_project/dbt/logs'}
+[0m14:31:16.052789 [error] [MainThread]: Encountered an error:
+Runtime Error
+  Could not find profile named 'my_data'
+[0m14:31:16.054413 [debug] [MainThread]: Resource report: {"command_name": "run", "command_success": false, "command_wall_clock_time": 0.043670915, "process_in_blocks": "0", "process_kernel_time": 0.125389, "process_mem_max_rss": "103268352", "process_out_blocks": "0", "process_user_time": 0.689786}
+[0m14:31:16.054685 [debug] [MainThread]: Command `dbt run` failed at 14:31:16.054637 after 0.04 seconds
+[0m14:31:16.054873 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x108bad430>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x108bdcb60>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x108fbe9c0>]}
+[0m14:31:16.055043 [debug] [MainThread]: Flushing usage events
+[0m14:31:16.757395 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m14:35:05.583018 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1042b31a0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x105974710>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1059743e0>]}
+
+
+============================== 14:35:05.586251 | 2578a540-a470-419c-957f-d58dfc7961e2 ==============================
+[0m14:35:05.586251 [info ] [MainThread]: Running with dbt=1.10.11
+[0m14:35:05.586602 [debug] [MainThread]: running dbt with arguments {'log_format': 'default', 'profiles_dir': '/Users/wijdancederlid/.dbt', 'indirect_selection': 'eager', 'invocation_command': 'dbt run -s stg_customers_unnested.sql', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'write_json': 'True', 'no_print': 'None', 'static_parser': 'True', 'log_cache_events': 'False', 'version_check': 'True', 'send_anonymous_usage_stats': 'True', 'target_path': 'None', 'fail_fast': 'False', 'cache_selected_only': 'False', 'use_colors': 'True', 'printer_width': '80', 'warn_error': 'None', 'partial_parse': 'True', 'empty': 'False', 'log_path': '/Users/wijdancederlid/Desktop/data-enginering/dbt-exercise/my_dbt_project/dbt/logs', 'quiet': 'False', 'introspect': 'True', 'debug': 'False', 'use_experimental_parser': 'False'}
+[0m14:35:05.588277 [error] [MainThread]: Encountered an error:
+Runtime Error
+  Could not find profile named 'my_data'
+[0m14:35:05.589900 [debug] [MainThread]: Resource report: {"command_name": "run", "command_success": false, "command_wall_clock_time": 0.04611446, "process_in_blocks": "0", "process_kernel_time": 0.138838, "process_mem_max_rss": "104726528", "process_out_blocks": "0", "process_user_time": 0.719426}
+[0m14:35:05.590168 [debug] [MainThread]: Command `dbt run` failed at 14:35:05.590122 after 0.05 seconds
+[0m14:35:05.590347 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1049c8b30>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x104eaaa80>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x104ea8f20>]}
+[0m14:35:05.590517 [debug] [MainThread]: Flushing usage events
+[0m14:35:06.287496 [debug] [MainThread]: An error was encountered while trying to flush usage events

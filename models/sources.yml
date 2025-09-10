@@ -1,0 +1,12 @@
+version: 2
+sources:
+  - name: raw_data
+    database: evocative-volt-471608-p5     # Replace with your GCP project ID
+    schema: raw_data                    # Replace with your BigQuery dataset
+    tables:
+      - name: weather_raw               # Your data tables
+      - name: excersise_1_customers      # Note: Corrected spelling from 'excersise' and 'costumers'
+      - name: excersise_2_customers
+      - name: excersise_1_sessions
+      - name: excersise_1_orders
+      - name: excersise_1_playlists
